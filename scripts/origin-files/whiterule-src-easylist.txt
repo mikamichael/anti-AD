@@ -30,7 +30,6 @@
 @@||adjs.8591.com.tw^$script
 @@||adnet.qq.com^$~third-party
 @@||adoi.cn^$generichide
-@@||ads.alafish.cn^$~third-party
 @@||ads.atmosphere.copernicus.eu^$popup
 @@||ads.cs.washington.edu^$popup
 @@||ads.doordash.com^$popup
@@ -270,6 +269,7 @@
 @@||kantie.org^$generichide
 @@||kejilion.pro^$generichide
 @@||laosu.cf^$generichide
+@@||laosu.tech^$generichide
 @@||league-funny.com^$script,~third-party
 @@||lemon.baidu.com^
 @@||linetv.tw^$generichide
@@ -295,7 +295,6 @@
 @@||mi.cn^
 @@||milfzr.com^$generichide
 @@||minigame.qq.com^
-@@||mmgd.xyz^$generichide
 @@||mnighthk.net^$elemhide
 @@||mobinovels.com^$generichide
 @@||moegirl.org.cn^$generichide
@@ -414,6 +413,7 @@
 @@||tvb.com^$generichide
 @@||tvbanywherena.com^$generichide
 @@||twitch.tv^$generichide
+@@||udp2p.com^$generichide
 @@||ui.ads.microsoft.com^$~third-party
 @@||uiadmin.net^$generichide
 @@||upxin.net^$generichide
@@ -440,7 +440,6 @@
 @@||wikiquote.org^$generichide
 @@||wikiversity.org^$generichide
 @@||wiktionary.org^$generichide
-@@||winwk.com^$generichide
 @@||wuyong.fun^$generichide
 @@||www.gsxt.gov.cn^
 @@||www.youtube.com^$generichide
