@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612131827
+! Version: 202612161830
 ! Title: Fanboy's Annoyance List
-! Last modified: 13 Dec 2026 18:27 UTC
+! Last modified: 16 Dec 2026 18:30 UTC
 ! Expires: 4 days (update frequency)
-! Commit: f556f713df2252248c66dbefe972948a7aa8e39d
+! Commit: ca55e623b872c5d9cacb9d073b3ede776af4528d
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -80,6 +80,7 @@
 /no-right-click-images.js
 /no-right-click.js
 /norightclick.js
+/plugins/right-click-disable-orignal/*
 /plugins/rightclick/*
 /t42-content-protector/js/protector.min.js
 ! Anti-Snow effects
@@ -622,7 +623,6 @@ _backToTop.
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /shareThisIcons.png
@@ -32333,7 +32333,7 @@ annualreviews.org###article-back-to-top
 britishland.com###auto-top-link
 shameless.com###b2t
 news.tvbs.com.tw,whtop.com###back
-accessnow.org,al-watan.com,appdate.lk,brevzin.github.io,coinedcuisine.com,datamation.com,duhuliye.com,enotecapirovano.com,internetdrogist.nl,krdb.com,leakedzone.com,manhwabtt.cc,neue-impulse-verlag.de,partijvoorzeeland.nl,qatar-tribune.com,qualisseg.com.br,rbatv.com.br,sandordargo.com,sfu.ca,slocounty.ca.gov,sportando.basketball,tagliapasta.com,tfn.scot,volexity.com###back-to-top
+accessnow.org,al-watan.com,appdate.lk,brevzin.github.io,coinedcuisine.com,datamation.com,duhuliye.com,enotecapirovano.com,internetdrogist.nl,krdb.com,leakedzone.com,manhwabtt.cc,neue-impulse-verlag.de,news.med.miami.edu,partijvoorzeeland.nl,qatar-tribune.com,qualisseg.com.br,rbatv.com.br,sandordargo.com,sfu.ca,slocounty.ca.gov,sportando.basketball,tagliapasta.com,tfn.scot,volexity.com###back-to-top
 stoneberry.com###backTo
 bigislandnow.com,cen.acs.org,emaya.es,med.stanford.edu,mmoga.co.uk,mmoga.com,mmoga.de,mmoga.es,mmoga.fr,mmoga.se,toplegal.it,tsc.ca,vov.vn###backToTop
 cdw.com###backToTopWrapper
@@ -37040,6 +37040,7 @@ androidpolice.com##.btn-x
 consumerreports.org##.btn__social
 bu.edu##.bu-sharing
 channelnewsasia.com##.button--google-preferred
+autoblog.com##.button--secondary
 notateslaapp.com##.button-follow
 unz.com##.button-holder
 healthline.com##.button-wrapper
@@ -38487,7 +38488,7 @@ goodyfeed.com##[href^="https://t.me/"]
 hentai-moon.com##[href^="https://telegram.me/"]
 hentai-moon.com##[href^="https://twitter.com/"]
 irishnews.com##[href^="https://whatsapp.com/channel/"]
-dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,mothership.sg##[href^="https://www.google.com/preferences/source"]
+dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,gizmodo.com,mothership.sg##[href^="https://www.google.com/preferences/"]
 militarywatchmagazine.com##[href^="https://x.com/MilitaryWatchM"]
 ynetnews.com##[style="display: flex; justify-content: center; width:100%;height:65px;border: 1px solid #e6e6e6;border-radius: 5px;background-color: #fff;box-sizing: border-box; margin: 20px auto;"]
 startuphub.ai##[title="Follow us on Google News"]
@@ -39444,6 +39445,7 @@ orderofmalta.org.hk###policy_privacy
 nba.com###policy_wrapper
 z8games.com###policyupdate20180525_box
 isa-sociology.org###politica
+sellercentral.amazon.co.uk###poly-consent-banner
 vanguardsmoke.com###pop_wholes
 vanguardsmoke.com###pop_wholes_bg
 pamgolding.co.za###popi-notification
@@ -42068,6 +42070,7 @@ adler-apotheke-kirchheim.de,apo-srb.de,apotheke-alt-buckow.de,apotheke-am-engelb
 ! .cookie-overlay
 analyticsmania.com,chapelle.co.uk,direct-book.com,mtis.by,museum.nl,pyszne.pl,solomycar.co.il##.cookie-overlay
 ! wildcard
+sellercentral.amazon.*###cookie-consent-window
 cam4.*##.EEoPD
 evertiq.*##.cc-container
 twinkl.*##.cookie-consent-popup-container
@@ -50978,7 +50981,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||iconspedia.com/icon/$image,~third-party
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
